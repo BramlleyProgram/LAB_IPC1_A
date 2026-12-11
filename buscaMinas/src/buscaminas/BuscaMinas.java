@@ -27,7 +27,7 @@ public class BuscaMinas {
               System.out.println("======================");
         matix.imprimirTablero(tablero);
         
-        System.out.println("===========  TTTT ===========");
+        System.out.println("=========== F E L I Z  N A V I D A D ===========");
         tree.triangulo();
         
     }//find del metodo main
